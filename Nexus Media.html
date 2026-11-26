@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nexus Media - Future-Proof Digital Agency</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap');
+        
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+
+        /* Custom glow effects untuk nuansa futuristik cyber */
+        .glow-cyan:hover {
+            box-shadow: 0 0 20px rgba(6, 182, 212, 0.4);
+        }
+        .glow-purple {
+            box-shadow: 0 0 40px rgba(168, 85, 247, 0.15);
+        }
+        .text-glow-cyan {
+            text-shadow: 0 0 10px rgba(6, 182, 212, 0.5);
+        }
+    </style>
+</head>
+<body class="bg-slate-950 text-slate-100 antialiased overflow-x-hidden">
+
+    <!-- BACKGROUND GLOW DECORATIONS -->
+    <div class="absolute top-0 left-1/4 w-96 h-96 bg-purple-900/10 rounded-full blur-[120px] pointer-events-none"></div>
+    <div class="absolute top-[1000px] right-1/4 w-[500px] h-[500px] bg-cyan-900/10 rounded-full blur-[150px] pointer-events-none"></div>
+
+    <!-- NAVBAR -->
+    <header class="border-b border-slate-900 bg-slate-950/70 backdrop-blur-md sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <div class="flex items-center gap-2 font-black text-xl tracking-wider text-white">
+                <i data-lucide="framer" class="text-cyan-400 w-6 h-6"></i>
+                <span>NEXUS<span class="text-purple-500">MEDIA</span></span>
+            </div>
+            <nav class="hidden md:flex items-center gap-8 text-sm font-semibold text-slate-400">
+                <a href="#layanan" class="hover:text-cyan-400 transition">Layanan</a>
+                <a href="#portfolio" class="hover:text-cyan-400 transition">Portfolio</a>
+                <a href="#statistik" class="hover:text-cyan-400 transition">Pencapaian</a>
+            </nav>
+            <a href="#kontak" class="border border-cyan-500/30 hover:border-cyan-400 text-cyan-400 bg-cyan-950/20 px-5 py-2 rounded-full text-sm font-bold tracking-wide transition glow-cyan">
+                Konsultasi Gratis
+            </a>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="relative pt-24 pb-20 md:pt-36 md:pb-32 px-6">
+        <div class="max-w-5xl mx-auto text-center space-y-8 relative z-10">
+            <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full text-xs font-bold bg-purple-950/60 border border-purple-500/30 text-purple-300 uppercase tracking-widest">
+                <span class="w-2 h-2 rounded-full bg-cyan-400 animate-pulse"></span> Next-Gen Digital Agency
+            </span>
+            <h1 class="text-4xl md:text-7xl font-extrabold text-white tracking-tight leading-[1.1]">
+                Kami Mendesain Masa Depan <br>
+                <span class="bg-clip-text text-transparent bg-gradient-to-r from-cyan-400 via-teal-400 to-purple-500">
+                    Brand Digital Anda
+                </span>
+            </h1>
+            <p class="text-slate-400 text-lg md:text-xl max-w-3xl mx-auto font-light leading-relaxed">
+                Nexus Media mengombinasikan kode mutakhir, strategi berbasis data, dan desain visual bold untuk mendominasi lanskap pasar digital.
+            </p>
+            <div class="pt-4 flex flex-col sm:flex-row justify-center items-center gap-4">
+                <a href="#kontak" class="w-full sm:w-auto bg-gradient-to-r from-cyan-500 to-purple-600 hover:opacity-90 text-white font-bold px-8 py-4 rounded-xl transition shadow-lg shadow-purple-500/10 flex items-center justify-center gap-2">
+                    Mulai Proyek Anda <i data-lucide="arrow-up-right" class="w-5 h-5"></i>
+                </a>
+                <a href="#portfolio" class="w-full sm:w-auto border border-slate-800 hover:bg-slate-900 text-slate-300 font-bold px-8 py-4 rounded-xl transition">
+                    Lihat Portfolio
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- DAFTAR LAYANAN -->
+    <section id="layanan" class="py-24 border-y border-slate-900 bg-slate-900/20 relative">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-4">
+                <div>
+                    <span class="text-cyan-400 font-bold text-sm uppercase tracking-widest block mb-2">Apa Yang Kami Lakukan</span>
+                    <h2 class="text-3xl md:text-5xl font-extrabold text-white tracking-tight">Layanan Solusi Digital</h2>
+                </div>
+                <p class="text-slate-400 max-w-md font-light">Strategi komprehensif yang dirancang khusus untuk mengakselerasi pertumbuhan bisnis Anda di era modern.</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Layanan 1 -->
+                <div class="bg-slate-900/40 border border-slate-800/80 p-8 rounded-2xl transition hover:border-purple-500/40 hover:bg-slate-900/60 group">
+                    <div class="w-12 h-12 bg-purple-950/50 border border-purple-500/30 rounded-xl flex items-center justify-center text-purple-400 mb-6 group-hover:scale-110 transition">
+                        <i data-lucide="layers"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3">UI/UX & Branding</h3>
+                    <p class="text-slate-400 text-sm font-light leading-relaxed">Pembuatan identitas brand yang kuat dan perancangan antarmuka aplikasi berestetika tinggi yang memikat pengguna.</p>
+                </div>
+                <!-- Layanan 2 -->
+                <div class="bg-slate-900/40 border border-slate-800/80 p-8 rounded-2xl transition hover:border-cyan-500/40 hover:bg-slate-900/60 group">
+                    <div class="w-12 h-12 bg-cyan-950/50 border border-cyan-500/30 rounded-xl flex items-center justify-center text-cyan-400 mb-6 group-hover:scale-110 transition">
+                        <i data-lucide="code-2"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3">Web & App Development</h3>
+                    <p class="text-slate-400 text-sm font-light leading-relaxed">Pengembangan website korporat, e-commerce, hingga aplikasi custom yang cepat, responsif, dan aman.</p>
+                </div>
+                <!-- Layanan 3 -->
+                <div class="bg-slate-900/40 border border-slate-800/80 p-8 rounded-2xl transition hover:border-purple-500/40 hover:bg-slate-900/60 group">
+                    <div class="w-12 h-12 bg-purple-950/50 border border-purple-500/30 rounded-xl flex items-center justify-center text-purple-400 mb-6 group-hover:scale-110 transition">
+                        <i data-lucide="bar-chart-3"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3">Digital Marketing</h3>
+                    <p class="text-slate-400 text-sm font-light leading-relaxed">Optimasi SEO, manajemen performa iklan (Ads), dan strategi konten media sosial berorientasi konversi tinggi.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PORTFOLIO GRID ELEGAN -->
+    <section id="portfolio" class="py-24">
+        <div class="max-w-7xl mx-auto px-6">
+            <div class="text-center max-w-3xl mx-auto mb-16 space-y-3">
+                <span class="text-purple-400 font-bold text-sm uppercase tracking-widest">Karya Terpilih</span>
+                <h2 class="text-3xl md:text-5xl font-extrabold text-white tracking-tight">Showcase Portfolio</h2>
+            </div>
+
+            <!-- Grid Portfolio -->
+            <div class="grid md:grid-cols-2 gap-8">
+                <!-- Project 1 -->
+                <div class="group relative rounded-2xl overflow-hidden border border-slate-900 bg-slate-900 aspect-[16/10]">
+                    <!-- Placeholder Visual Grafik Cyber / Mockup -->
+                    <div class="absolute inset-0 bg-gradient-to-br from-purple-950/50 via-slate-950 to-slate-900 flex items-center justify-center p-8">
+                        <div class="text-center opacity-20 group-hover:opacity-40 transition duration-500">
+                            <span class="text-6xl font-bold tracking-widest text-slate-500">CYBERPAY</span>
+                        </div>
+                    </div>
+                    <!-- Overlay Detail Konten saat Hover -->
+                    <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/70 to-transparent flex flex-col justify-end p-8 translate-y-2 group-hover:translate-y-0 opacity-0 group-hover:opacity-100 transition-all duration-300">
+                        <span class="text-cyan-400 text-xs font-bold uppercase tracking-wider mb-1">Fintech Mobile App</span>
+                        <h3 class="text-2xl font-bold text-white">CyberPay - Next-gen Neobank UI/UX</h3>
+                        <p class="text-slate-400 text-sm font-light mt-2 max-w-md">Redesain aplikasi dompet digital dengan fokus pada transaksi asinkronus super cepat.</p>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="group relative rounded-2xl overflow-hidden border border-slate-900 bg-slate-900 aspect-[16/10]">
+                    <!-- Placeholder Visual Grafik Cyber / Mockup -->
+                    <div class="absolute inset-0 bg-gradient-to-br from-cyan-950/50 via-slate-950 to-slate-900 flex items-center justify-center p-8">
+                        <div class="text-center opacity-20 group-hover:opacity-40 transition duration-500">
+                            <span class="text-6xl font-bold tracking-widest text-slate-500">AVATAR.AI</span>
+                        </div>
+                    </div>
+                    <!-- Overlay Detail Konten saat Hover -->
+                    <div class="absolute inset-0 bg-gradient-to-t from-slate-950 via-slate-950/70 to-transparent flex flex-col justify-end p-8 translate-y-2 group-hover:translate-y-0 opacity-0 group-hover:opacity-100 transition-all duration-300">
+                        <span class="text-purple-400 text-xs font-bold uppercase tracking-wider mb-1">Web Development</span>
+                        <h3 class="text-2xl font-bold text-white">Avatar AI - Landing Page & Web App</h3>
+                        <p class="text-slate-400 text-sm font-light mt-2 max-w-md">Pembuatan platform generator gambar berbasis AI dengan WebGL interaktif kompleks.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- STATISTIK PENCAPAIAN -->
+    <section id="statistik" class="py-16 border-t border-slate-900 bg-slate-950">
+        <div class="max-w-7xl mx-auto px-6 grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+            <div class="space-y-1">
+                <p class="text-4xl md:text-5xl font-extrabold text-white text-glow-cyan">100+</p>
+                <p class="text-slate-400 text-xs md:text-sm uppercase tracking-widest font-semibold">Klien Puas Global</p>
+            </div>
+            <div class="space-y-1">
+                <p class="text-4xl md:text-5xl font-extrabold text-purple-400">250+</p>
+                <p class="text-slate-400 text-xs md:text-sm uppercase tracking-widest font-semibold">Proyek Selesai</p>
+            </div>
+            <div class="space-y-1">
+                <p class="text-4xl md:text-5xl font-extrabold text-white text-glow-cyan">45M+</p>
+                <p class="text-slate-400 text-xs md:text-sm uppercase tracking-widest font-semibold">Revenue Didorong</p>
+            </div>
+            <div class="space-y-1">
+                <p class="text-4xl md:text-5xl font-extrabold text-purple-400">98%</p>
+                <p class="text-slate-400 text-xs md:text-sm uppercase tracking-widest font-semibold">Retention Rate</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- LEAD CAPTURE FORMULIR KONTAK INTERAKTIF -->
+    <section id="kontak" class="py-24 border-t border-slate-900 bg-gradient-to-b from-slate-950 to-slate-900 relative">
+        <div class="max-w-4xl mx-auto px-6 relative z-10">
+            <div class="bg-slate-900/60 border border-slate-800 p-8 md:p-12 rounded-3xl glow-purple backdrop-blur-sm space-y-8">
+                
+                <div class="text-center max-w-xl mx-auto space-y-2">
+                    <h2 class="text-3xl md:text-4xl font-extrabold text-white tracking-tight">Mari Mulai Babak Baru Bisnis Anda</h2>
+                    <p class="text-slate-400 font-light text-sm">Isi formulir singkat di bawah ini. Tim pakar digital kami akan menjadwalkan sesi konsultasi gratis strategis dalam 1x24 jam.</p>
+                </div>
+
+                <!-- Formulir Kontak -->
+                <form id="leadForm" onsubmit="handleFormSubmit(event)" class="space-y-6">
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div class="space-y-2">
+                            <label class="text-xs font-bold text-slate-400 uppercase tracking-wider block">Nama Lengkap</label>
+                            <input type="text" required class="w-full bg-slate-950 border border-slate-800 rounded-xl px-4 py-3.5 text-white text-sm focus:outline-none focus:border-cyan-400 transition" placeholder="John Doe">
+                        </div>
+                        <div class="space-y-2">
+                            <label class="text-xs font-bold text-slate-400 uppercase tracking-wider block">Email Bisnis</label>
+                            <input type="email" required class="w-full bg-slate-950 border border-slate-800 rounded-xl px-4 py-3.5 text-white text-sm focus:outline-none focus:border-cyan-400 transition" placeholder="john@perusahaan.com">
+                        </div>
+                    </div>
+
+                    <div class="space-y-2">
+                        <label class="text-xs font-bold text-slate-400 uppercase tracking-wider block">Layanan Yang Dibutuhkan</label>
+                        <select class="w-full bg-slate-950 border border-slate-800 rounded-xl px-4 py-3.5 text-slate-400 text-sm focus:outline-none focus:border-cyan-400 transition">
+                            <option>UI/UX Design & Branding</option>
+                            <option>Web & App Development</option>
+                            <option>Digital Marketing Growth</option>
+                            <option>Konsultasi Skala Penuh</option>
+                        </select>
+                    </div>
+
+                    <div class="space-y-2">
+                        <label class="text-xs font-bold text-slate-400 uppercase tracking-wider block">Detail Singkat Proyek</label>
+                        <textarea rows="4" class="w-full bg-slate-950 border border-slate-800 rounded-xl px-4 py-3.5 text-white text-sm focus:outline-none focus:border-cyan-400 transition resize-none" placeholder="Ceritakan tujuan atau masalah bisnis Anda..."></textarea>
+                    </div>
+
+                    <!-- Button Submit -->
+                    <button type="submit" class="w-full bg-gradient-to-r from-cyan-500 to-purple-600 hover:opacity-90 text-white font-bold py-4 rounded-xl text-sm tracking-wide uppercase transition flex items-center justify-center gap-2">
+                        <span>Kirim & Jadwalkan Konsultasi</span> <i data-lucide="send" class="w-4 h-4"></i>
+                    </button>
+                </form>
+
+                <!-- Custom Success Toast (Tersembunyi Awalnya) -->
+                <div id="successMessage" class="hidden bg-cyan-950/40 border border-cyan-500/30 p-4 rounded-xl text-center text-cyan-400 text-sm font-medium">
+                    🎉 Terima kasih! Data Anda berhasil terkirim. Tim Nexus Media akan segera menghubungi Anda.
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-slate-950 border-t border-slate-900 py-12 text-center text-xs text-slate-600 tracking-wider">
+        <p>&copy; 2026 NEXUS MEDIA DIGITAL AGENCY. ALL RIGHTS RESERVED.</p>
+    </footer>
+
+    <script>
+        // Inisialisasi Ikon Lucide
+        lucide.createIcons();
+
+        // Handler Formulir Interaktif Sederhana
+        function handleFormSubmit(event) {
+            event.preventDefault();
+            
+            // Sembunyikan form dan tampilkan pesan sukses
+            document.getElementById('leadForm').classList.add('hidden');
+            const successBox = document.getElementById('successMessage');
+            successBox.classList.remove('hidden');
+            
+            // Efek scroll halus fokus ke pesan sukses
+            successBox.scrollIntoView({ behavior: 'smooth', block: 'center' });
+        }
+    </script>
+</body>
+</html>

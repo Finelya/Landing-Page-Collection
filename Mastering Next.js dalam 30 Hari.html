@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mastering Next.js dalam 30 Hari - Kelas Intensif Web Developer</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+
+        /* Accordion Utility */
+        .syllabus-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease-in-out, padding 0.2s ease-in-out;
+        }
+        .syllabus-item.active .syllabus-answer {
+            max-height: 300px;
+            padding: 20px;
+        }
+        .syllabus-item.active .chevron-icon {
+            transform: rotate(180deg);
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900 antialiased">
+
+    <!-- TOP URGENCY BANNER -->
+    <div class="bg-red-600 text-white text-center py-2 px-4 text-xs md:text-sm font-bold tracking-wide">
+        🚨 SISA 7 SLOT TERSISA! Pendaftaran gelombang ini akan ditutup malam ini.
+    </div>
+
+    <!-- HERO SECTION -->
+    <section class="bg-slate-950 text-white pt-16 pb-24 px-6 relative overflow-hidden">
+        <!-- Dekorasi Background -->
+        <div class="absolute top-1/4 left-1/2 -translate-x-1/2 w-[600px] h-[600px] bg-blue-600/10 rounded-full blur-[120px] pointer-events-none"></div>
+
+        <div class="max-w-4xl mx-auto text-center space-y-6 relative z-10">
+            <span class="inline-flex items-center gap-1.5 py-1 px-3 rounded-full text-xs font-bold bg-blue-500/10 border border-blue-500/30 text-blue-400 uppercase tracking-wider">
+                <i data-lucide="terminal" class="w-3.5 h-3.5"></i> Khusus Web Developer Pemula (React/JS)
+            </span>
+            <h1 class="text-4xl md:text-6xl font-extrabold tracking-tight leading-[1.15]">
+                Kuasai Next.js dalam 30 Hari, Siap Kerja Sebagai <span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-cyan-400">Frontend Engineer</span>
+            </h1>
+            <p class="text-slate-400 text-lg md:text-xl max-w-2xl mx-auto font-light">
+                Berhenti terjebak dalam tutorial-hell. Bangun 4 proyek riil berstandar industri dengan App Router, SSR, dan Server Actions dari nol.
+            </p>
+
+            <!-- COUNTDOWN TIMER BOX -->
+            <div class="bg-slate-900 border border-slate-800 p-6 rounded-2xl max-w-md mx-auto my-8 shadow-xl">
+                <p class="text-xs uppercase tracking-widest font-bold text-amber-400 mb-3">Diskon 70% Berakhir Dalam:</p>
+                <div class="grid grid-cols-4 gap-2 font-mono text-2xl md:text-3xl font-black">
+                    <div class="bg-slate-950 p-2 rounded-xl border border-slate-800"><span id="timer-hours">02</span><span class="text-[10px] block font-sans text-slate-500 font-medium">Jam</span></div>
+                    <div class="bg-slate-950 p-2 rounded-xl border border-slate-800"><span id="timer-mins">45</span><span class="text-[10px] block font-sans text-slate-500 font-medium">Menit</span></div>
+                    <div class="bg-slate-950 p-2 rounded-xl border border-slate-800"><span id="timer-secs">12</span><span class="text-[10px] block font-sans text-slate-500 font-medium">Detik</span></div>
+                    <div class="bg-slate-950 p-2 rounded-xl border border-slate-800 text-red-400"><span id="timer-ms">99</span><span class="text-[10px] block font-sans text-slate-500 font-medium">Milidetik</span></div>
+                </div>
+            </div>
+
+            <!-- CTA UTAMA KONTRAS -->
+            <div class="space-y-3">
+                <a href="#pricing" class="inline-flex items-center justify-center gap-3 bg-orange-500 hover:bg-orange-600 text-white font-extrabold text-lg px-8 py-4 rounded-xl transition shadow-lg shadow-orange-500/20 w-full sm:w-auto transform hover:scale-[1.02]">
+                    <span>Amankan Slot Kamu Sekarang</span> <i data-lucide="arrow-right" class="w-5 h-5"></i>
+                </a>
+                <p class="text-xs text-slate-400 flex items-center justify-center gap-2">
+                    <i data-lucide="check-circle-2" class="text-emerald-400 w-4 h-4"></i> Akses Selamanya • Grup Komunitas Discord VIP
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- SOCIAL PROOF / TRUST BADGES -->
+    <section class="bg-slate-900 border-y border-slate-800 py-6 text-center text-slate-400 text-xs md:text-sm font-medium px-4">
+        <div class="max-w-5xl mx-auto flex flex-wrap justify-center items-center gap-6 md:gap-12">
+            <span class="flex items-center gap-2"><i data-lucide="users" class="text-blue-400 w-4 h-4"></i> 1,420+ Alumni Lulus</span>
+            <span class="flex items-center gap-2"><i data-lucide="star" class="text-amber-400 w-4 h-4 fill-current"></i> Rating 4.9/5 dari Pemula</span>
+            <span class="flex items-center gap-2"><i data-lucide="briefcase" class="text-cyan-400 w-4 h-4"></i> Kurikulum Standar Industri 2026</span>
+        </div>
+    </section>
+
+    <!-- SILABUS KURIKULUM (ACCORDION) -->
+    <section class="py-20 px-6 max-w-3xl mx-auto">
+        <div class="text-center mb-12 space-y-2">
+            <h2 class="text-3xl font-extrabold text-slate-950 tracking-tight">Kurikulum Terstruktur & Ramah Pemula</h2>
+            <p class="text-slate-600">Disusun langkah demi langkah tanpa membuang waktu Anda dengan teori yang tidak terpakai.</p>
+        </div>
+
+        <!-- Accordion Container -->
+        <div class="space-y-4">
+            <!-- Minggu 1 -->
+            <div class="syllabus-item bg-white border border-slate-200 rounded-xl overflow-hidden shadow-sm active">
+                <button onclick="toggleSyllabus(this)" class="w-full px-6 py-5 flex items-center justify-between text-left font-bold text-slate-950 hover:bg-slate-50 transition">
+                    <div>
+                        <span class="text-blue-600 text-xs uppercase font-extrabold tracking-wider block mb-1">Minggu 01</span>
+                        <span class="text-base md:text-lg">Fondasi & Next.js App Router</span>
+                    </div>
+                    <i data-lucide="chevron-down" class="chevron-icon w-5 h-5 text-slate-400 transition-transform duration-300"></i>
+                </button>
+                <div class="syllabus-answer text-slate-600 text-sm border-t border-slate-100 bg-slate-50/50">
+                    <ul class="list-disc list-inside space-y-2">
+                        <li>Memahami perbedaan React murni vs Next.js</li>
+                        <li>Struktur folder App Router (`layout.js`, `page.js`, `loading.js`)</li>
+                        <li>Client Components vs Server Components (Kapan harus menggunakannya)</li>
+                        <li>**Proyek 1:** Membangun Website Portfolio Personal Super Cepat</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Minggu 2 -->
+            <div class="syllabus-item bg-white border border-slate-200 rounded-xl overflow-hidden shadow-sm">
+                <button onclick="toggleSyllabus(this)" class="w-full px-6 py-5 flex items-center justify-between text-left font-bold text-slate-950 hover:bg-slate-50 transition">
+                    <div>
+                        <span class="text-blue-600 text-xs uppercase font-extrabold tracking-wider block mb-1">Minggu 02</span>
+                        <span class="text-base md:text-lg">Data Fetching & Integrasi Database</span>
+                    </div>
+                    <i data-lucide="chevron-down" class="chevron-icon w-5 h-5 text-slate-400 transition-transform duration-300"></i>
+                </button>
+                <div class="syllabus-answer text-slate-600 text-sm border-t border-slate-100 bg-slate-50/50">
+                    <ul class="list-disc list-inside space-y-2">
+                        <li>SSR (Server-Side Rendering) dan SSG (Static Site Generation)</li>
+                        <li>Koneksi database dengan Prisma ORM dan PostgreSQL</li>
+                        <li>Mengamankan API Route internal</li>
+                        <li>**Proyek 2:** Membangun Aplikasi Blog dengan Sistem Komentar Real-time</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Minggu 3 -->
+            <div class="syllabus-item bg-white border border-slate-200 rounded-xl overflow-hidden shadow-sm">
+                <button onclick="toggleSyllabus(this)" class="w-full px-6 py-5 flex items-center justify-between text-left font-bold text-slate-950 hover:bg-slate-50 transition">
+                    <div>
+                        <span class="text-blue-600 text-xs uppercase font-extrabold tracking-wider block mb-1">Minggu 03</span>
+                        <span class="text-base md:text-lg">Autentikasi & Server Actions</span>
+                    </div>
+                    <i data-lucide="chevron-down" class="chevron-icon w-5 h-5 text-slate-400 transition-transform duration-300"></i>
+                </button>
+                <div class="syllabus-answer text-slate-600 text-sm border-t border-slate-100 bg-slate-50/50">
+                    <ul class="list-disc list-inside space-y-2">
+                        <li>Sistem login aman menggunakan Auth.js (NextAuth)</li>
+                        <li>Mutasi data instan tanpa API Route via Server Actions</li>
+                        <li>Validasi form aman di sisi server menggunakan Zod</li>
+                        <li>**Proyek 3:** Membangun Dasbor Keuangan / FinTech Sederhana</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROFIL MENTOR -->
+    <section class="py-20 bg-slate-100 border-y border-slate-200 px-6">
+        <div class="max-w-4xl mx-auto grid md:grid-cols-12 gap-10 items-center">
+            <div class="md:col-span-4 flex justify-center">
+                <div class="w-48 h-48 rounded-2xl bg-gradient-to-tr from-blue-600 to-cyan-400 p-1 shadow-md">
+                    <!-- Placeholder Avatar Mewah -->
+                    <div class="w-full h-full bg-slate-900 rounded-xl flex items-center justify-center text-white font-bold text-3xl font-mono">
+                        EK
+                    </div>
+                </div>
+            </div>
+            <div class="md:col-span-8 space-y-4 text-center md:text-left">
+                <span class="text-blue-600 font-extrabold text-xs uppercase tracking-widest block">Belajar Dari Praktisi</span>
+                <h2 class="text-3xl font-extrabold text-slate-950">Kenalin Mentor Kamu: Evan Kurnia</h2>
+                <p class="text-slate-600 leading-relaxed font-light">
+                    Mantan Senior Frontend Engineer di salah satu Unicorn teknologi Indonesia dengan pengalaman 7+ tahun. Telah bermigrasi ke Next.js sejak versi awal dan berpengalaman membangun arsitektur web yang menangani jutaan traffic per bulan.
+                </p>
+                <div class="flex flex-wrap gap-4 justify-center md:justify-start text-xs text-slate-500 font-medium">
+                    <span>⚡ Ex-Tech Lead</span>
+                    <span>🎥 Konten Kreator Edukasi Web Dev</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRICING SECTION -->
+    <section id="pricing" class="py-20 px-6 max-w-md mx-auto text-center">
+        <div class="bg-white border-2 border-blue-600 rounded-3xl p-8 shadow-xl relative transform scale-105">
+            <span class="absolute -top-3.5 left-1/2 -translate-x-1/2 bg-blue-600 text-white text-xs font-bold py-1 px-4 rounded-full uppercase tracking-widest">
+                Penawaran Terbatas
+            </span>
+            
+            <h3 class="text-xl font-extrabold text-slate-950 mb-1">Akses Batch Pendaftaran Juni 2026</h3>
+            <p class="text-slate-500 text-sm">Sekali bayar, akses materi selamanya.</p>
+
+            <div class="my-6">
+                <span class="text-sm text-slate-400 line-through block">Rp 1.499.000</span>
+                <span class="text-4xl font-black text-slate-950 tracking-tight">Rp 449.000</span>
+                <span class="text-xs bg-amber-100 text-amber-800 font-bold px-2 py-0.5 rounded ml-1">HEMAT 70%</span>
+            </div>
+
+            <ul class="text-left space-y-3 text-sm text-slate-600 mb-8 border-t border-slate-100 pt-6">
+                <li class="flex items-center gap-2.5"><i data-lucide="check" class="text-emerald-500 w-4 h-4 flex-shrink-0"></i> 40+ Video Modul HD (Bahasa Indonesia)</li>
+                <li class="flex items-center gap-2.5"><i data-lucide="check" class="text-emerald-500 w-4 h-4 flex-shrink-0"></i> Source Code 4 Proyek Riil</li>
+                <li class="flex items-center gap-2.5"><i data-lucide="check" class="text-emerald-500 w-4 h-4 flex-shrink-0"></i> Review Code Tugas Individu oleh Mentor</li>
+                <li class="flex items-center gap-2.5"><i data-lucide="check" class="text-emerald-500 w-4 h-4 flex-shrink-0"></i> Sertifikat Kelulusan Digital</li>
+            </ul>
+
+            <a href="#" class="block w-full text-center bg-orange-500 hover:bg-orange-600 text-white font-black py-4 rounded-xl transition shadow-md shadow-orange-500/20 text-md uppercase tracking-wider">
+                Amankan Slot Kamu Sekarang
+            </a>
+            <p class="text-[11px] text-slate-400 mt-2">🔒 Pembayaran Aman Instan via QRIS, GoPay, & Transfer Bank</p>
+        </div>
+    </section>
+
+    <!-- JAMINAN UANG KEMBALI 100% -->
+    <section class="pb-24 px-6 max-w-2xl mx-auto">
+        <div class="bg-emerald-50 border border-emerald-200 rounded-2xl p-6 flex flex-col sm:flex-row gap-5 items-center">
+            <div class="w-14 h-14 bg-emerald-600 rounded-full flex items-center justify-center text-white flex-shrink-0 shadow-md shadow-emerald-200">
+                <i data-lucide="shield-alert" class="w-7 h-7"></i>
+            </div>
+            <div class="space-y-1 text-center sm:text-left">
+                <h4 class="font-bold text-slate-900 text-base">Jaminan 14 Hari Uang Kembali 100%</h4>
+                <p class="text-slate-600 text-sm leading-relaxed font-light">
+                    Ikuti kelasnya selama 14 hari. Jika Anda merasa materinya terlalu sulit, tidak berkualitas, atau tidak mendapatkan benefit apa pun, email kami. Uang Anda kami kembalikan utuh tanpa banyak tanya. **Zero Risk.**
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-slate-950 text-slate-600 py-8 text-center text-xs border-t border-slate-900">
+        <p>&copy; 2026 Mastering Next.js. Seluruh hak cipta dilindungi undang-undang.</p>
+    </footer>
+
+    <!-- INTERACTIVE JAVASCRIPT -->
+    <script>
+        // Inisialisasi Ikon Lucide
+        lucide.createIcons();
+
+        // Accordion Controller
+        function toggleSyllabus(button) {
+            const currentItem = button.parentElement;
+            const isActive = currentItem.classList.contains('active');
+            
+            document.querySelectorAll('.syllabus-item').forEach(item => {
+                item.classList.remove('active');
+            });
+
+            if (!isActive) {
+                currentItem.classList.add('active');
+            }
+        }
+
+        // Real-time Countdown Timer (3 Jam dari sekarang untuk simulasi urgensi dinamis)
+        let totalTimeMs = (2 * 60 * 60 * 1000) + (45 * 60 * 1000) + (12 * 1000); // 2 jam, 45 menit, 12 detik
+
+        const timerHours = document.getElementById('timer-hours');
+        const timerMins = document.getElementById('timer-mins');
+        const timerSecs = document.getElementById('timer-secs');
+        const timerMs = document.getElementById('timer-ms');
+
+        const countdown = setInterval(() => {
+            if (totalTimeMs <= 0) {
+                clearInterval(countdown);
+                return;
+            }
+            
+            totalTimeMs -= 10; // Kurangi per 10 milidetik
+
+            let hours = Math.floor(totalTimeMs / (1000 * 60 * 60));
+            let mins = Math.floor((totalTimeMs % (1000 * 60 * 60)) / (1000 * 60));
+            let secs = Math.floor((totalTimeMs % (1000 * 60)) / 1000);
+            let ms = Math.floor((totalTimeMs % 1000) / 10);
+
+            timerHours.innerText = String(hours).padStart(2, '0');
+            timerMins.innerText = String(mins).padStart(2, '0');
+            timerSecs.innerText = String(secs).padStart(2, '0');
+            timerMs.innerText = String(ms).padStart(2, '0');
+
+        }, 10);
+    </script>
+</body>
+</html>

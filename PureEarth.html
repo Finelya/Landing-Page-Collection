@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PureEarth - Botol Minum Self-Filtering Ramah Lingkungan</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,400&display=swap');
+        
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+        .font-serif { font-family: 'Playfair Display', serif; }
+
+        /* Custom Earthy Palette Overrides */
+        .bg-sage-dark { background-color: #2d3a31; }
+        .bg-sage-light { background-color: #e3eae4; }
+        .bg-sand { background-color: #f7f4eb; }
+        .text-sage { color: #4a5d4e; }
+    </style>
+</head>
+<body class="bg-[#FAF9F5] text-stone-800 antialiased">
+
+    <!-- HEADER / NAVBAR -->
+    <header class="w-full bg-[#FAF9F5]/80 backdrop-blur-md sticky top-0 z-50 border-b border-stone-200/60">
+        <div class="max-w-6xl mx-auto px-6 h-20 flex items-center justify-between">
+            <div class="flex items-center gap-2 text-xl font-bold tracking-tight text-stone-900">
+                <i data-lucide="leaf" class="text-emerald-700 fill-emerald-700/10 w-6 h-6"></i>
+                <span class="font-serif italic font-normal tracking-wide">Pure</span><span>Earth</span>
+            </div>
+            <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-stone-600">
+                <a href="#dampak" class="hover:text-emerald-800 transition">Dampak Lingkungan</a>
+                <a href="#fitur" class="hover:text-emerald-800 transition">Sertifikasi</a>
+                <a href="#demo" class="hover:text-emerald-800 transition">Cara Kerja</a>
+            </nav>
+            <a href="#beli" class="bg-emerald-800 hover:bg-emerald-900 text-white font-semibold text-xs px-5 py-3 uppercase tracking-wider rounded-full transition shadow-sm">
+                Pesan Sekarang
+            </a>
+        </div>
+    </header>
+
+    <!-- HERO SECTION (CLEAN VISUAL) -->
+    <section class="max-w-6xl mx-auto px-6 pt-12 pb-20 grid md:grid-cols-12 gap-12 items-center">
+        <!-- Teks Deskripsi -->
+        <div class="md:col-span-6 space-y-6 text-center md:text-left">
+            <span class="inline-flex items-center gap-1.5 py-1 px-3 rounded-full text-xs font-semibold bg-emerald-100 text-emerald-800">
+                🌱 100% Bebas BPA & Plastik Sekali Pakai
+            </span>
+            <h1 class="text-4xl md:text-6xl font-serif font-bold text-stone-900 leading-[1.15]">
+                Air Bersih Alami, Di Mana Saja, <span class="italic font-normal text-emerald-800">Tanpa Plastik.</span>
+            </h1>
+            <p class="text-stone-600 text-base md:text-lg font-light leading-relaxed">
+                PureEarth adalah botol minum pintar dengan teknologi pemurnian elektro-adsorpsi internal. Mengubah air keran atau mata air biasa menjadi air siap minum yang segar dan murni seketika.
+            </p>
+            
+            <div class="pt-2 flex flex-col sm:flex-row justify-center md:justify-start gap-4">
+                <a href="#beli" class="bg-emerald-800 hover:bg-emerald-900 text-white font-bold text-sm px-8 py-4 rounded-xl shadow-lg shadow-emerald-900/10 transition text-center">
+                    Mulai Hidup Berkelanjutan
+                </a>
+                <a href="#demo" class="border border-stone-300 hover:bg-stone-100 text-stone-700 font-medium text-sm px-8 py-4 rounded-xl transition flex items-center justify-center gap-2">
+                    <i data-lucide="play-circle" class="w-5 h-5"></i> Lihat Video Demo
+                </a>
+            </div>
+        </div>
+
+        <!-- Clean Product Visual Placeholder -->
+        <div class="md:col-span-6 flex justify-center relative">
+            <!-- Background Decorative Shape -->
+            <div class="absolute inset-0 bg-sage-light rounded-[3rem] transform rotate-3 -z-10 scale-95 opacity-70"></div>
+            
+            <!-- Main Product Placeholder (Clean & Minimalist Box) -->
+            <div class="w-full max-w-sm bg-white p-8 rounded-[3rem] border border-stone-200 shadow-xl text-center space-y-6 relative z-10">
+                <div class="w-40 h-72 mx-auto bg-gradient-to-b from-stone-100 via-emerald-50 to-stone-200 rounded-3xl flex flex-col justify-between p-4 shadow-inner relative">
+                    <!-- Penutup Botol -->
+                    <div class="w-16 h-6 bg-stone-700 rounded-md mx-auto -mt-6 shadow"></div>
+                    <!-- Indikator Filter -->
+                    <div class="w-3 h-3 rounded-full bg-cyan-400 mx-auto mt-4 animate-pulse shadow-sm shadow-cyan-300"></div>
+                    <!-- Label Minimalis Botol -->
+                    <div class="text-[11px] font-serif tracking-widest text-stone-500 uppercase">PureEarth</div>
+                </div>
+                <div class="space-y-1">
+                    <h3 class="font-serif text-xl font-bold text-stone-900">PureEarth Original V2</h3>
+                    <p class="text-xs text-stone-500 font-medium">Kapasitas 650ml • Lapisan Stainless Insulasi Termal</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- IMPACT SECTION (DAMPAK LINGKUNGAN) -->
+    <section id="dampak" class="bg-sage-dark text-stone-100 py-20 px-6">
+        <div class="max-w-5xl mx-auto">
+            <div class="text-center max-w-xl mx-auto mb-16 space-y-2">
+                <span class="text-emerald-400 font-mono text-xs uppercase tracking-widest">Kontribusi Anda</span>
+                <h2 class="text-3xl md:text-4xl font-serif font-bold text-white">Satu Botol, Dampak Masif Nyata</h2>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8 text-center">
+                <div class="p-8 bg-white/5 rounded-2xl border border-white/10 space-y-3">
+                    <div class="text-emerald-400 flex justify-center"><i data-lucide="trash-2" class="w-8 h-8"></i></div>
+                    <p class="text-4xl md:text-5xl font-extrabold text-white font-serif">500+</p>
+                    <p class="text-stone-300 text-sm font-light">Botol Plastik Sekali Pakai Dihemat Per Orang Tiap Tahun</p>
+                </div>
+                <div class="p-8 bg-white/5 rounded-2xl border border-white/10 space-y-3">
+                    <div class="text-emerald-400 flex justify-center"><i data-lucide="droplet" class="w-8 h-8"></i></div>
+                    <p class="text-4xl md:text-5xl font-extrabold text-white font-serif">100%</p>
+                    <p class="text-stone-300 text-sm font-light">Mikroplastik dan Klorin Berbahaya Disaring Sempurna</p>
+                </div>
+                <div class="p-8 bg-white/5 rounded-2xl border border-white/10 space-y-3">
+                    <div class="text-emerald-400 flex justify-center"><i data-lucide="trees" class="w-8 h-8"></i></div>
+                    <p class="text-4xl md:text-5xl font-extrabold text-white font-serif">0</p>
+                    <p class="text-stone-300 text-sm font-light">Jejak Karbon Sia-sia dari Distribusi Air Kemasan Pabrik</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CERTIFICATIONS SECTION -->
+    <section id="fitur" class="py-16 bg-sand border-b border-stone-200 px-6 text-center">
+        <div class="max-w-4xl mx-auto space-y-8">
+            <p class="text-xs uppercase tracking-widest font-semibold text-stone-500">Sertifikasi & Standar Keamanan Internasional</p>
+            <div class="flex flex-wrap justify-center items-center gap-8 md:gap-16 opacity-75">
+                <div class="flex items-center gap-2 font-bold text-stone-700 text-sm border-2 border-stone-400/40 px-4 py-2 rounded-lg">
+                    <i data-lucide="shield-check" class="text-emerald-700"></i> NSF/ANSI 42 Certified
+                </div>
+                <div class="flex items-center gap-2 font-bold text-stone-700 text-sm border-2 border-stone-400/40 px-4 py-2 rounded-lg">
+                    <i data-lucide="check-square" class="text-emerald-700"></i> FDA Approved Material
+                </div>
+                <div class="flex items-center gap-2 font-bold text-stone-700 text-sm border-2 border-stone-400/40 px-4 py-2 rounded-lg">
+                    <i data-lucide="globe" class="text-emerald-700"></i> 1% For The Planet Member
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- VIDEO DEMONSTRASI SINGKAT -->
+    <section id="demo" class="py-24 px-6 max-w-4xl mx-auto">
+        <div class="text-center space-y-3 mb-12">
+            <span class="text-emerald-800 font-semibold text-xs uppercase tracking-widest block">Mudah Digunakan</span>
+            <h2 class="text-3xl md:text-4xl font-serif font-bold text-stone-900">Lihat PureEarth Beraksi dalam 15 Detik</h2>
+            <p class="text-stone-500 max-w-md mx-auto text-sm font-light">Cukup isi dari keran, tekan tombol, dan nikmati hidrasi murni instan.</p>
+        </div>
+
+        <!-- Video Frame Placeholder -->
+        <div class="w-full aspect-video bg-stone-900 rounded-3xl border border-stone-200 shadow-2xl relative overflow-hidden group flex items-center justify-center">
+            <!-- Representasi Visual Thumbnail Video -->
+            <div class="absolute inset-0 bg-cover bg-center opacity-40 mix-blend-multiply" style="background-image: url('https://images.unsplash.com/photo-1523362628745-0c100150b504?auto=format&fit=crop&w=1200&q=80');"></div>
+            
+            <button onclick="playVideoSimulation()" id="playBtn" class="w-20 h-20 bg-white hover:bg-amber-50 rounded-full flex items-center justify-center text-emerald-900 shadow-xl transition transform hover:scale-105 z-10">
+                <i data-lucide="play" class="w-8 h-8 fill-current ml-1"></i>
+            </button>
+
+            <!-- Teks Simulasi Video -->
+            <div id="videoOverlayText" class="hidden absolute bottom-6 left-6 right-6 bg-stone-950/80 backdrop-blur p-4 rounded-xl text-center text-xs text-stone-300 z-10 font-mono">
+                [Simulasi]: Memutar video proses filtrasi membran karbon aktif menyerap kontaminan berbahaya...
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION CTA / LEAD CAPTURE -->
+    <section id="beli" class="pb-24 px-6 max-w-4xl mx-auto">
+        <div class="bg-sage-light border border-emerald-800/20 rounded-[2.5rem] p-8 md:p-12 grid md:grid-cols-12 gap-8 items-center shadow-lg">
+            <div class="md:col-span-7 space-y-4 text-center md:text-left">
+                <h3 class="text-2xl md:text-4xl font-serif font-bold text-stone-900">Beralih ke PureEarth Hari Ini</h3>
+                <p class="text-stone-600 text-sm md:text-base font-light leading-relaxed">
+                    Setiap pembelian botol PureEarth berkontribusi langsung pada penanaman satu pohon di area deforestasi kritis. Bersama, kita pulihkan bumi.
+                </p>
+                <div class="pt-2 flex flex-wrap gap-4 justify-center md:justify-start font-medium text-xs text-stone-600">
+                    <span class="flex items-center gap-1.5"><i data-lucide="truck" class="w-4 h-4 text-emerald-800"></i> Gratis Ongkir Se-Indonesia</span>
+                    <span class="flex items-center gap-1.5"><i data-lucide="rotate-ccw" class="w-4 h-4 text-emerald-800"></i> Garansi Puas 30 Hari</span>
+                </div>
+            </div>
+            
+            <div class="md:col-span-5 bg-white p-6 rounded-2xl border border-stone-200/80 shadow-md space-y-4">
+                <div class="text-center border-b border-stone-100 pb-3">
+                    <span class="text-xs text-stone-400 line-through block">Rp 599.000</span>
+                    <span class="text-3xl font-bold text-stone-900">Rp 349.000</span>
+                </div>
+                <a href="https://wa.me/6281234567890" target="_blank" class="block w-full text-center bg-emerald-800 hover:bg-emerald-900 text-white font-bold py-3.5 rounded-xl transition text-sm">
+                    Beli Sekarang via WhatsApp
+                </a>
+                <p class="text-[10px] text-center text-stone-400">Tersedia juga di Tokopedia & Shopee</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-stone-900 text-stone-500 py-12 text-center text-xs tracking-wide border-t border-stone-800">
+        <p class="font-serif italic text-sm text-stone-400 mb-2">PureEarth International</p>
+        <p>&copy; 2026 PureEarth Project. Didukung oleh Gerakan Bebas Sampah Plastik.</p>
+    </footer>
+
+    <script>
+        // Inisialisasi Ikon Lucide
+        lucide.createIcons();
+
+        // Simulasi Interaksi Tombol Putar Video
+        function playVideoSimulation() {
+            const playBtn = document.getElementById('playBtn');
+            const overlayText = document.getElementById('videoOverlayText');
+            
+            playBtn.classList.add('hidden');
+            overlayText.classList.remove('hidden');
+            
+            // Kembalikan ke kondisi awal setelah 5 detik simulasi selesai
+            setTimeout(() => {
+                playBtn.classList.remove('hidden');
+                overlayText.classList.add('hidden');
+            }, 5000);
+        }
+    </script>
+</body>
+</html>

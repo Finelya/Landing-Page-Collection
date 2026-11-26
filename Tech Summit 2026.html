@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jakarta Tech Summit 2026 — Mewujudkan Masa Depan Teknologi</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+
+        /* RESET & BASE STYLES */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        html {
+            scroll-behavior: smooth;
+            font-family: 'Inter', sans-serif;
+            background-color: #ffffff;
+            color: #1E293B;
+        }
+        body {
+            line-height: 1.6;
+        }
+
+        /* VARIABLE WARNA */
+        :root {
+            --navy-dark: #0B192C;
+            --navy-light: #1E3E62;
+            --gold: #D4AF37;
+            --gold-hover: #FFD700;
+            --slate-100: #F1F5F9;
+            --slate-500: #64748B;
+        }
+
+        /* UTILITIES */
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+        .section-padding {
+            padding: 80px 0;
+        }
+        .text-center {
+            text-center: center;
+            text-align: center;
+        }
+        .section-title {
+            font-size: 2rem;
+            font-weight: 700;
+            color: var(--navy-dark);
+            margin-bottom: 12px;
+        }
+        .section-subtitle {
+            color: var(--slate-500);
+            font-size: 1rem;
+            max-width: 600px;
+            margin: 0 auto 48px auto;
+        }
+
+        /* HEADER & NAVIGATION */
+        header {
+            background-color: var(--navy-dark);
+            border-bottom: 1px solid rgba(212, 175, 55, 0.2);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            height: 80px;
+        }
+        .logo {
+            color: #ffffff;
+            font-weight: 700;
+            font-size: 1.25rem;
+            letter-spacing: 1px;
+        }
+        .logo span {
+            color: var(--gold);
+        }
+        nav a {
+            color: #E2E8F0;
+            text-decoration: none;
+            font-size: 0.9rem;
+            font-weight: 500;
+            margin-left: 32px;
+            transition: color 0.2s;
+        }
+        nav a:hover {
+            color: var(--gold);
+        }
+
+        /* HERO SECTION */
+        .hero {
+            background-linear-gradient: transform;
+            background: linear-gradient(135deg, #0B192C 0%, #1E3E62 100%);
+            color: #ffffff;
+            padding: 100px 0 120px 0;
+            text-align: center;
+            position: relative;
+        }
+        .hero h1 {
+            font-size: 3rem;
+            font-weight: 700;
+            letter-spacing: -1px;
+            line-height: 1.2;
+            margin-bottom: 16px;
+        }
+        .hero h1 span {
+            color: var(--gold);
+        }
+        .hero .tagline {
+            font-size: 1.2rem;
+            color: #94A3B8;
+            max-width: 700px;
+            margin: 0 auto 40px auto;
+            font-weight: 300;
+        }
+        /* Detail Informasi Utama */
+        .hero-meta {
+            display: inline-flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 24px;
+            background-color: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(212, 175, 55, 0.2);
+            padding: 16px 32px;
+            border-radius: 8px;
+            margin-bottom: 40px;
+        }
+        .meta-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 0.95rem;
+            font-weight: 500;
+        }
+        .meta-item .icon {
+            color: var(--gold);
+        }
+        /* CTA Button */
+        .btn-cta {
+            display: inline-block;
+            background-color: var(--gold);
+            color: var(--navy-dark);
+            text-decoration: none;
+            padding: 16px 36px;
+            font-weight: 700;
+            border-radius: 6px;
+            font-size: 1rem;
+            transition: background-color 0.2s, transform 0.2s;
+            box-shadow: 0 4px 14px rgba(212, 175, 55, 0.2);
+        }
+        .btn-cta:hover {
+            background-color: var(--gold-hover);
+            transform: translateY(-2px);
+        }
+
+        /* SPEAKERS SECTION */
+        .speakers-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 40px;
+        }
+        .speaker-card {
+            text-align: center;
+        }
+        .speaker-avatar {
+            width: 140px;
+            height: 140px;
+            border-radius: 50%;
+            background-color: var(--slate-100);
+            margin: 0 auto 20px auto;
+            border: 3px solid var(--gold);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--slate-500);
+            overflow: hidden;
+        }
+        .speaker-avatar svg {
+            width: 60px;
+            height: 60px;
+            color: #CBD5E1;
+        }
+        .speaker-name {
+            font-size: 1.15rem;
+            font-weight: 700;
+            color: var(--navy-dark);
+            margin-bottom: 4px;
+        }
+        .speaker-title {
+            font-size: 0.85rem;
+            color: var(--slate-500);
+            font-weight: 500;
+        }
+
+        /* RUNDOWN / TIMELINE SECTION */
+        .bg-light {
+            background-color: var(--slate-100);
+        }
+        .timeline {
+            max-width: 750px;
+            margin: 0 auto;
+            position: relative;
+        }
+        .timeline-item {
+            display: flex;
+            margin-bottom: 24px;
+            background: #ffffff;
+            border-radius: 8px;
+            border-left: 4px solid var(--gold);
+            padding: 20px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.02);
+        }
+        .timeline-time {
+            min-width: 120px;
+            font-weight: 700;
+            color: var(--navy-light);
+            font-size: 1rem;
+        }
+        .timeline-content h4 {
+            font-size: 1.1rem;
+            color: var(--navy-dark);
+            margin-bottom: 6px;
+        }
+        .timeline-content p {
+            font-size: 0.9rem;
+            color: var(--slate-500);
+        }
+
+        /* MAP / LOCATION SECTION */
+        .map-placeholder {
+            width: 100%;
+            height: 350px;
+            background-color: #E2E8F0;
+            border-radius: 8px;
+            border: 2px dashed #CBD5E1;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            color: var(--slate-500);
+            gap: 12px;
+        }
+        .map-placeholder p {
+            font-weight: 500;
+            font-size: 0.95rem;
+        }
+
+        /* FOOTER */
+        footer {
+            background-color: var(--navy-dark);
+            color: #94A3B8;
+            padding: 40px 0;
+            font-size: 0.85rem;
+            border-top: 1px solid rgba(255,255,255,0.05);
+        }
+        .footer-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 16px;
+        }
+
+        /* RESPONSIVE DESIGN (MOBILE FRIENDLY) */
+        @media (max-width: 768px) {
+            .nav-container {
+                flex-direction: column;
+                justify-content: center;
+                gap: 12px;
+                height: auto;
+                padding: 16px 0;
+            }
+            nav a {
+                margin: 0 12px;
+            }
+            .hero h1 {
+                font-size: 2.2rem;
+            }
+            .hero .tagline {
+                font-size: 1rem;
+            }
+            .hero-meta {
+                flex-direction: column;
+                gap: 12px;
+                padding: 16px;
+                width: 100%;
+            }
+            .timeline-item {
+                flex-direction: column;
+                gap: 8px;
+            }
+            .timeline-time {
+                min-width: auto;
+            }
+            .footer-content {
+                flex-direction: column;
+                text-align: center;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="container nav-container">
+            <div class="logo">JARTA<span>SUMMIT</span></div>
+            <nav>
+                <a href="#pembicara">Pembicara</a>
+                <a href="#jadwal">Jadwal</a>
+                <a href="#lokasi">Lokasi</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h1>Jakarta Tech Summit <span>2026</span></h1>
+            <p class="tagline">Pertemuan teknologi tahunan terbesar nasional yang mempertemukan para inovator, CTO, dan developer berbakat untuk mendiskusikan AI, Web3, dan infrastruktur cloud masa depan.</p>
+            
+            <div class="hero-meta">
+                <div class="meta-item">
+                    <svg class="icon" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="4" rx="2" ry="2"></rect><line x1="16" x2="16" y1="2" y2="6"></line><line x1="8" x2="8" y1="2" y2="6"></line><line x1="3" x2="21" y1="10" y2="10"></line></svg>
+                    <span>22 - 23 Oktober 2026</span>
+                </div>
+                <div class="meta-item">
+                    <svg class="icon" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                    <span>The Ritz-Carlton, Mega Kuningan, Jakarta</span>
+                </div>
+            </div>
+
+            <div>
+                <a href="#pendaftaran" class="btn-cta">Dapatkan Tiket Sekarang</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="pembicara" class="section-padding">
+        <div class="container">
+            <div class="text-center">
+                <h2 class="section-title">Para Pembicara Utama</h2>
+                <p class="section-subtitle">Dengarkan insight eksklusif langsung dari para pemimpin industri teknologi yang merancang masa depan ekosistem digital Indonesia.</p>
+            </div>
+
+            <div class="speakers-grid">
+                <div class="speaker-card">
+                    <div class="speaker-avatar">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+                    </div>
+                    <h3 class="speaker-name">Prof. Rian Utama</h3>
+                    <p class="speaker-title">AI Research Lead at Nusantara AI</p>
+                </div>
+                <div class="speaker-card">
+                    <div class="speaker-avatar">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+                    </div>
+                    <h3 class="speaker-name">Amara Lubis</h3>
+                    <p class="speaker-title">VP of Engineering at GoScale</p>
+                </div>
+                <div class="speaker-card">
+                    <div class="speaker-avatar">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+                    </div>
+                    <h3 class="speaker-name">Deni Wijaya</h3>
+                    <p class="speaker-title">Head of Cloud Architecture at CyberCloud ID</p>
+                </div>
+                <div class="speaker-card">
+                    <div class="speaker-avatar">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1"><path d="M19 21v-2a4 4 0 0 0-4-4H9a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+                    </div>
+                    <h3 class="speaker-name">Sarah Jasmine</h3>
+                    <p class="speaker-title">Cybersecurity Director at SafeWeb Asia</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="jadwal" class="section-padding bg-light">
+        <div class="container">
+            <div class="text-center">
+                <h2 class="section-title">Agenda & Rundown Acara</h2>
+                <p class="section-subtitle">Susunan jadwal sesi diskusi interaktif dan keynote seminar sepanjang gelaran acara.</p>
+            </div>
+
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-time">08:00 - 09:00</div>
+                    <div class="timeline-content">
+                        <h4>Registrasi Peserta & Morning Coffee</h4>
+                        <p>Penukaran tiket fisik di Grand Ballroom lobby dan sesi networking awal antar peserta.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-time">09:15 - 10:30</div>
+                    <div class="timeline-content">
+                        <h4>Sesi Pembuka: Lanskap AI Nasional 2026</h4>
+                        <p>Dibawakan oleh Prof. Rian Utama mengenai integrasi Large Language Model lokal pada layanan publik.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-time">10:45 - 12:00</div>
+                    <div class="timeline-content">
+                        <h4>Panel Diskusi: Skalabilitas Infrastruktur di Era Data Masif</h4>
+                        <p>Diskusi interaktif panel bersama Amara Lubis dan Deni Wijaya mengenai manajemen server nir-sentuh.</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-time">12:00 - 13:30</div>
+                    <div class="timeline-content">
+                        <h4>Istirahat & Makan Siang Bersama</h4>
+                        <p>Sesi santai sekaligus kunjungan pameran teknologi di booth sponsor utama.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="lokasi" class="section-padding">
+        <div class="container">
+            <div class="text-center">
+                <h2 class="section-title">Lokasi Pelaksanaan</h2>
+                <p class="section-subtitle">Diselenggarakan secara offline di jantung pusat bisnis Jakarta. Akses mudah dijangkau via transportasi umum.</p>
+            </div>
+
+            <div class="map-placeholder">
+                <svg width="48" height="48" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path d="m3 6 6-3 6 3 6-3v15l-6 3-6-3-6 3V6Zm6-3v15m6-12v15"></path></svg>
+                <p>Google Maps Preview — Ballroom The Ritz-Carlton, Mega Kuningan, Jakarta</p>
+                <span style="font-size: 0.8rem; color: #94A3B8;">Kordinat: -6.2285, 106.8273</span>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container footer-content">
+            <div>
+                <strong>Jakarta Tech Summit 2026</strong> — Kolaborasi Komunitas Inovasi Digital.
+            </div>
+            <div>
+                &copy; 2026 Jakarta Tech Summit. All Rights Reserved.
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
